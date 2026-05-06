@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>People's Development & Plantation – Contact</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Lora:ital,wght@0,400;0,600;1,400&family=Open+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="contact">
+<nav id="navbar">
+  <div class="container">
+    <div class="nav-inner">
+      <a class="nav-logo" href="home.html">
+        <img class="logo-mark" src="logo.jpeg" alt="People's Development & Plantation logo" />
+        <div class="logo-text">
+          <strong>People's Development</strong>
+          <span>&amp; Plantation</span>
+        </div>
+      </a>
+      <div class="nav-links">
+        <a href="home.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="service.html">Services</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html" class="contact-nav active">Contact Us</a>
+      </div>
+      <button class="hamburger" id="hamburger" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="home.html"> <i class="fas fa-home"></i> &nbsp;Home</a>
+  <a href="about.html"> <i class="fas fa-info-circle"></i> &nbsp;About Us</a>
+  <a href="service.html"> <i class="fas fa-seedling"></i> &nbsp;Services</a>
+  <a href="gallery.html"> <i class="fas fa-images"></i> &nbsp;Gallery</a>
+  <a href="contact.html" class="contact-nav"> <i class="fas fa-envelope"></i> &nbsp;Contact Us</a>
+</div>
+<div class="page-hero">
+  <div class="container">
+    <h1>Contact Us</h1>
+    <p>Reach out to our team — we'd love to help you grow.</p>
+  </div>
+</div>
+<section class="contact-section">
+  <div class="container">
+    <div class="reveal" style="text-align:center;max-width:600px;margin:0 auto 0;">
+      <div class="section-tag">Get in Touch</div>
+      <h2 class="section-title">We're Here to <span>Help You</span></h2>
+      <div class="divider" style="margin:0 auto 16px;"></div>
+      <p class="section-lead" style="margin:0 auto">Contact our loan officers today. We respond within one business day.</p>
+    </div>
+    <div class="contact-layout">
+      <div class="contact-form-wrap reveal-left">
+        <h3><i class="fas fa-envelope-open-text" style="color:var(--gold);margin-right:8px;"></i>Send a Message</h3>
+        <div class="form-row">
+          <div class="form-group"><label>First Name</label><input type="text" id="c-fname" placeholder="Sunil" /></div>
+          <div class="form-group"><label>Last Name</label><input type="text" id="c-lname" placeholder="Perera" /></div>
+        </div>
+        <div class="form-group"><label>Email Address</label><input type="email" id="c-email" placeholder="sunil@example.com" /></div>
+        <div class="form-group"><label>Phone Number</label><input type="tel" id="c-phone" placeholder="+94 77 123 4567" /></div>
+        <div class="form-group"><label>Message</label><textarea id="c-message" rows="5" placeholder="Tell us about your loan inquiry…"></textarea></div>
+        <button class="btn-send" onclick="sendContact()"><i class="fas fa-paper-plane"></i>&nbsp; Send Message</button>
+      </div>
+      <div class="contact-info reveal-right">
+        <div class="contact-map">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d253682.45032672737!2d79.77274637!3d6.92147919!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae253d10f7a7003%3A0x320b2e4d32d3838d!2sColombo%2C%20Sri%20Lanka!5e0!3m2!1sen!2s!4v1716892000000!5m2!1sen!2s" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <div class="contact-details">
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div class="contact-item-text"><strong>Address</strong><span>No. 42, Galle Road, Colombo 03, Sri Lanka</span></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fas fa-phone"></i></div>
+            <div class="contact-item-text"><strong>Phone</strong><span>+94 11 234 5678 &nbsp;|&nbsp; +94 77 987 6543</span></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fas fa-envelope"></i></div>
+            <div class="contact-item-text"><strong>Email</strong><span>info@pdplantation.lk</span></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon"><i class="fas fa-clock"></i></div>
+            <div class="contact-item-text"><strong>Office Hours</strong><span>Mon–Fri 8:30 AM – 5:00 PM &nbsp;|&nbsp; Sat 9 AM – 1 PM</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<footer id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:18px;">
+          <img class="logo-mark" src="logo.jpeg" alt="People's Development & Plantation logo" />
+          <div class="logo-text">
+            <strong>People's Development</strong>
+            <span>&amp; Plantation</span>
+          </div>
+        </div>
+        <p>Empowering Sri Lankan farmers with responsible financial services and agricultural development support since 2001.</p>
+        <div class="social-links">
+          <a class="social-link" href="#"><i class="fab fa-facebook-f"></i></a>
+          <a class="social-link" href="#"><i class="fab fa-twitter"></i></a>
+          <a class="social-link" href="#"><i class="fab fa-instagram"></i></a>
+          <a class="social-link" href="#"><i class="fab fa-youtube"></i></a>
+          <a class="social-link" href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="home.html"><i class="fas fa-chevron-right"></i>Home</a></li>
+          <li><a href="about.html"><i class="fas fa-chevron-right"></i>About Us</a></li>
+          <li><a href="service.html"><i class="fas fa-chevron-right"></i>Loan Services</a></li>
+          <li><a href="gallery.html"><i class="fas fa-chevron-right"></i>Gallery</a></li>
+          <li><a href="contact.html"><i class="fas fa-chevron-right"></i>Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Our Services</h4>
+        <ul>
+          <li><a href="service.html"><i class="fas fa-chevron-right"></i>Crop Loans</a></li>
+          <li><a href="service.html"><i class="fas fa-chevron-right"></i>Equipment Finance</a></li>
+          <li><a href="service.html"><i class="fas fa-chevron-right"></i>Plantation Loans</a></li>
+          <li><a href="service.html"><i class="fas fa-chevron-right"></i>Livestock Finance</a></li>
+          <li><a href="service.html"><i class="fas fa-chevron-right"></i>Farm Housing</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Find Us</h4>
+        <div class="footer-map">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d253682.45032672737!2d79.77274637!3d6.92147919!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae253d10f7a7003%3A0x320b2e4d32d3838d!2sColombo%2C%20Sri%20Lanka!5e0!3m2!1sen!2s!4v1716892000000!5m2!1sen!2s" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <div class="footer-contact-item"><i class="fas fa-map-marker-alt"></i>No. 42, Galle Road, Colombo 03</div>
+        <div class="footer-contact-item"><i class="fas fa-phone"></i>+94 11 234 5678</div>
+        <div class="footer-contact-item"><i class="fas fa-envelope"></i>info@pdplantation.lk</div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 People's Development & Plantation. All rights reserved.</span>
+      <div class="footer-legal">
+        <button onclick="openModal('terms')">Terms & Conditions</button>
+        <button onclick="openModal('privacy')">Privacy Policy</button>
+      </div>
+    </div>
+  </div>
+</footer>
+<div class="modal-overlay" id="modal-overlay" onclick="closeModal(event)">
+  <div class="modal-box">
+    <div class="modal-header">
+      <h2 id="modal-title">Terms & Conditions</h2>
+      <button class="modal-close" onclick="closeModal(true)"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="modal-body" id="modal-body"></div>
+  </div>
+</div>
+<div class="success-toast" id="toast"><i class="fas fa-check-circle"></i> <span id="toastMsg">Message sent successfully!</span></div>
+<script src="script.js" defer></script>
+</body>
+</html>

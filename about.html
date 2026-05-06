@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>People's Development & Plantation – About</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Lora:ital,wght@0,400;0,600;1,400&family=Open+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="about">
+<nav id="navbar">
+  <div class="container">
+    <div class="nav-inner">
+      <a class="nav-logo" href="home.html">
+        <img class="logo-mark" src="logo.jpeg" alt="People's Development & Plantation logo" />
+        <div class="logo-text">
+          <strong>People's Development</strong>
+          <span>&amp; Plantation</span>
+        </div>
+      </a>
+      <div class="nav-links">
+        <a href="home.html">Home</a>
+        <a href="about.html" class="active">About Us</a>
+        <a href="service.html">Services</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html" class="contact-nav">Contact Us</a>
+      </div>
+      <button class="hamburger" id="hamburger" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="home.html"> <i class="fas fa-home"></i> &nbsp;Home</a>
+  <a href="about.html"> <i class="fas fa-info-circle"></i> &nbsp;About Us</a>
+  <a href="service.html"> <i class="fas fa-seedling"></i> &nbsp;Services</a>
+  <a href="gallery.html"> <i class="fas fa-images"></i> &nbsp;Gallery</a>
+  <a href="contact.html" class="contact-nav"> <i class="fas fa-envelope"></i> &nbsp;Contact Us</a>
+</div>
+<div class="page-hero">
+  <div class="container">
+    <h1>About Us</h1>
+    <p>Learn about our journey, mission, and commitment to Sri Lankan farmers.</p>
+  </div>
+</div>
+<section class="about-intro">
+  <div class="container">
+    <div class="about-grid">
+      <div class="reveal-left">
+        <div class="about-img">
+          <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=800&q=80" alt="Farming" />
+        </div>
+      </div>
+      <div class="reveal-right">
+        <div class="section-tag">Our Story</div>
+        <h2 class="section-title">Rooted in the <span>Land We Serve</span></h2>
+        <div class="divider"></div>
+        <p style="color:var(--text-muted);margin-bottom:18px;line-height:1.8;">Founded in 2001, People's Development & Plantation was born from a simple conviction — that every farmer in Sri Lanka deserves access to reliable financial support without bureaucratic hurdles.</p>
+        <p style="color:var(--text-muted);margin-bottom:28px;line-height:1.8;">Over two decades, we have grown from a small cooperative into a trusted institution serving over 12,000 farming families across 25 districts, providing over Rs. 2 billion in agricultural loans.</p>
+        <a class="btn btn-primary" href="contact.html"><i class="fas fa-phone"></i> Get in Touch</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section style="padding:80px 0;background:var(--bg-alt);">
+  <div class="container">
+    <div class="reveal" style="text-align:center;margin-bottom:48px;">
+      <div class="section-tag">Our Foundation</div>
+      <h2 class="section-title">Mission & <span>Vision</span></h2>
+      <div class="divider" style="margin:0 auto 0;"></div>
+    </div>
+    <div class="mission-vision-grid">
+      <div class="vm-card reveal">
+        <div class="vm-icon"><i class="fas fa-bullseye"></i></div>
+        <h3>Our Mission</h3>
+        <p>To deliver responsive, transparent, and affordable financial services to Sri Lankan farmers, while fostering sustainable agriculture practices that protect the environment and strengthen rural communities for future generations.</p>
+      </div>
+      <div class="vm-card reveal">
+        <div class="vm-icon"><i class="fas fa-eye"></i></div>
+        <h3>Our Vision</h3>
+        <p>To be the most trusted agriculture finance institution in Sri Lanka, empowering every farming family with accessible capital, modern knowledge, and sustainable development pathways — creating a prosperous rural economy.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section style="padding:80px 0;background:var(--white);">
+  <div class="container">
+    <div class="reveal" style="text-align:center;margin-bottom:48px;">
+      <div class="section-tag">Core Values</div>
+      <h2 class="section-title">What We <span>Stand For</span></h2>
+      <div class="divider" style="margin:0 auto;"></div>
+    </div>
+    <div class="values-grid">
+      <div class="value-item reveal"><div class="icon">🌱</div><h4>Integrity</h4><p>Transparent operations, honest practices, and ethical lending.</p></div>
+      <div class="value-item reveal"><div class="icon">🤲</div><h4>Inclusivity</h4><p>Loans designed for all farmers, regardless of scale or background.</p></div>
+      <div class="value-item reveal"><div class="icon">♻️</div><h4>Sustainability</h4><p>Promoting eco-friendly agriculture and responsible land use.</p></div>
+      <div class="value-item reveal"><div class="icon">🏆</div><h4>Excellence</h4><p>Continuously improving our services and farmer outcomes.</p></div>
+    </div>
+  </div>
+</section>
+<footer id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:18px;">
+          <img class="logo-mark" src="logo.jpeg" alt="People's Development & Plantation logo" />
+          <div class="logo-text">
+            <strong>People's Development</strong>
+            <span>&amp; Plantation</span>
+          </div>
+        </div>
+        <p>Empowering Sri Lankan farmers with responsible financial services and agricultural development support since 2001.</p>
+        <div class="social-links">
+          <a class="social-link" href="#"><i class="fab fa-facebook-f"></i></a>
+          <a class="social-link" href="#"><i class="fab fa-twitter"></i></a>
+          <a class="social-link" href="#"><i class="fab fa-instagram"></i></a>
+          <a class="social-link" href="#"><i class="fab fa-youtube"></i></a>
+          <a class="social-link" href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="home.html"><i class="fas fa-chevron-right"></i>Home</a></li>
+          <li><a href="about.html"><i class="fas fa-chevron-right"></i>About Us</a></li>
+          <li><a href="service.html"><i class="fas fa-chevron-right"></i>Loan Services</a></li>
+          <li><a href="gallery.html"><i class="fas fa-chevron-right"></i>Gallery</a></li>
+          <li><a href="contact.html"><i class="fas fa-chevron-right"></i>Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Our Services</h4>
+        <ul>
+          <li><a href="service.html"><i class="fas fa-chevron-right"></i>Crop Loans</a></li>
+          <li><a href="service.html"><i class="fas fa-chevron-right"></i>Equipment Finance</a></li>
+          <li><a href="service.html"><i class="fas fa-chevron-right"></i>Plantation Loans</a></li>
+          <li><a href="service.html"><i class="fas fa-chevron-right"></i>Livestock Finance</a></li>
+          <li><a href="service.html"><i class="fas fa-chevron-right"></i>Farm Housing</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Find Us</h4>
+        <div class="footer-map">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d253682.45032672737!2d79.77274637!3d6.92147919!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae253d10f7a7003%3A0x320b2e4d32d3838d!2sColombo%2C%20Sri%20Lanka!5e0!3m2!1sen!2s!4v1716892000000!5m2!1sen!2s" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <div class="footer-contact-item"><i class="fas fa-map-marker-alt"></i>No. 42, Galle Road, Colombo 03</div>
+        <div class="footer-contact-item"><i class="fas fa-phone"></i>+94 11 234 5678</div>
+        <div class="footer-contact-item"><i class="fas fa-envelope"></i>info@pdplantation.lk</div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 People's Development & Plantation. All rights reserved.</span>
+      <div class="footer-legal">
+        <button onclick="openModal('terms')">Terms & Conditions</button>
+        <button onclick="openModal('privacy')">Privacy Policy</button>
+      </div>
+    </div>
+  </div>
+</footer>
+<div class="modal-overlay" id="modal-overlay" onclick="closeModal(event)">
+  <div class="modal-box">
+    <div class="modal-header">
+      <h2 id="modal-title">Terms & Conditions</h2>
+      <button class="modal-close" onclick="closeModal(true)"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="modal-body" id="modal-body"></div>
+  </div>
+</div>
+<div class="success-toast" id="toast"><i class="fas fa-check-circle"></i> <span id="toastMsg">Message sent successfully!</span></div>
+<script src="script.js" defer></script>
+</body>
+</html>

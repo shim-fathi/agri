@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>People's Development & Plantation – Home</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Lora:ital,wght@0,400;0,600;1,400&family=Open+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="home">
+<nav id="navbar">
+  <div class="container">
+    <div class="nav-inner">
+      <a class="nav-logo" href="home.html">
+        <img class="logo-mark" src="logo.jpeg" alt="People's Development & Plantation logo" />
+        <div class="logo-text">
+          <strong>People's Development</strong>
+          <span>&amp; Plantation</span>
+        </div>
+      </a>
+      <div class="nav-links">
+        <a href="home.html" class="active">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="service.html">Services</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html" class="contact-nav">Contact Us</a>
+      </div>
+      <button class="hamburger" id="hamburger" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="home.html"> <i class="fas fa-home"></i> &nbsp;Home</a>
+  <a href="about.html"> <i class="fas fa-info-circle"></i> &nbsp;About Us</a>
+  <a href="service.html"> <i class="fas fa-seedling"></i> &nbsp;Services</a>
+  <a href="gallery.html"> <i class="fas fa-images"></i> &nbsp;Gallery</a>
+  <a href="contact.html" class="contact-nav"> <i class="fas fa-envelope"></i> &nbsp;Contact Us</a>
+</div>
+<section id="hero">
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-badge"><i class="fas fa-award"></i> Trusted Since 2001</div>
+      <h1 class="hero-title">Empowering Farmers with <em>Reliable Financial</em> Support</h1>
+      <p class="hero-subtitle">We provide tailored agriculture loans and development services to help farmers grow their land, increase yield, and build sustainable livelihoods.</p>
+      <div class="hero-btns">
+        <a class="btn btn-outline" href="service.html">
+          <i class="fas fa-arrow-right"></i> Explore Services
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat"><div class="num">12,000+</div><div class="lbl">Farmers Served</div></div>
+        <div class="hero-stat"><div class="num">Rs 2B+</div><div class="lbl">Loans Disbursed</div></div>
+        <div class="hero-stat"><div class="num">98%</div><div class="lbl">Satisfaction Rate</div></div>
+        <div class="hero-stat"><div class="num">23+</div><div class="lbl">Years Experience</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll"><span>Scroll</span><i class="fas fa-chevron-down"></i></div>
+</section>
+<section id="services-preview">
+  <div class="container">
+    <div class="reveal" style="text-align:center;max-width:600px;margin:0 auto 0">
+      <div class="section-tag">What We Offer</div>
+      <h2 class="section-title">Financial Solutions for <span>Every Farmer</span></h2>
+      <div class="divider" style="margin:0 auto 16px;"></div>
+      <p class="section-lead" style="margin:0 auto">From small-scale cultivation to large plantation projects, we have a loan product designed for your needs.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-icon">🌾</div>
+        <h3>Crop Production Loans</h3>
+        <p>Short-term financing for seasonal crop cultivation, seed purchase, fertilizers, and pest control.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🚜</div>
+        <h3>Equipment & Machinery</h3>
+        <p>Finance tractors, irrigation systems, and modern agricultural equipment with flexible EMIs.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🌳</div>
+        <h3>Plantation Development</h3>
+        <p>Long-term loans for rubber, coconut, tea, and other perennial plantation establishment.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🏠</div>
+        <h3>Agri-Housing Loans</h3>
+        <p>Build farm storage facilities, drying yards, and farmer homesteads on agricultural land.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="stats-band">
+  <div class="container">
+    <div class="stats-row">
+      <div class="stat-item reveal"><div class="stat-num">12K+</div><div class="stat-label">Active Farmers</div></div>
+      <div class="stat-item reveal"><div class="stat-num">Rs 2B</div><div class="stat-label">Loans Disbursed</div></div>
+      <div class="stat-item reveal"><div class="stat-num">25</div><div class="stat-label">Districts Covered</div></div>
+      <div class="stat-item reveal"><div class="stat-num">4.9★</div><div class="stat-label">Average Rating</div></div>
+    </div>
+  </div>
+</div>
+<section id="reviews-section">
+  <div class="container">
+    <div class="reveal" style="text-align:center;max-width:600px;margin:0 auto 0">
+      <div class="section-tag">Client Voices</div>
+      <h2 class="section-title">What Our <span>Farmers Say</span></h2>
+      <div class="divider" style="margin:0 auto 16px;"></div>
+      <p class="section-lead" style="margin:0 auto">Real stories from real farmers who have benefited from our services.</p>
+    </div>
+    <div class="reviews-layout">
+      <div class="review-form-wrap reveal-left">
+        <h3><i class="fas fa-pen-to-square" style="color:var(--gold);margin-right:8px;"></i>Share Your Experience</h3>
+        <div class="form-group">
+          <label>Your Name</label>
+          <input type="text" id="rev-name" placeholder="e.g. Sunil Perera" />
+        </div>
+        <div class="form-group">
+          <label>Rating</label>
+          <div class="star-picker" id="starPicker">
+            <i class="fas fa-star" data-val="1"></i>
+            <i class="fas fa-star" data-val="2"></i>
+            <i class="fas fa-star" data-val="3"></i>
+            <i class="fas fa-star" data-val="4"></i>
+            <i class="fas fa-star" data-val="5"></i>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Your Comment</label>
+          <textarea id="rev-comment" rows="4" placeholder="Tell us about your experience…"></textarea>
+        </div>
+        <button class="btn-submit-review" id="submitReview">
+          <i class="fas fa-paper-plane"></i>&nbsp; Share Your Experience
+        </button>
+      </div>
+      <div class="reveal-right">
+        <div class="reviews-list" id="reviewsList"></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section style="padding:100px 0;background:var(--white);">
+  <div class="container">
+    <div class="reveal" style="text-align:center;max-width:600px;margin:0 auto 56px;">
+      <div class="section-tag">Why Choose Us</div>
+      <h2 class="section-title">Built for <span>Farmers</span>, by Farmers</h2>
+      <div class="divider" style="margin:0 auto 0;"></div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;">
+      <div class="value-item reveal">
+        <div class="icon">⚡</div>
+        <h4>Fast Approval</h4>
+        <p>Loan decisions within 48 hours with minimal paperwork.</p>
+      </div>
+      <div class="value-item reveal">
+        <div class="icon">💰</div>
+        <h4>Low Interest</h4>
+        <p>Competitive rates starting from 6% per annum on agriculture loans.</p>
+      </div>
+      <div class="value-item reveal">
+        <div class="icon">🤝</div>
+        <h4>Dedicated Support</h4>
+        <p>Personal loan officers who understand your agricultural needs.</p>
+      </div>
+      <div class="value-item reveal">
+        <div class="icon">📋</div>
+        <h4>Flexible Repayment</h4>
+        <p>Seasonal repayment schedules aligned with harvest cycles.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<footer id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:18px;">
+          <img class="logo-mark" src="logo.jpeg" alt="People's Development & Plantation logo" />
+          <div class="logo-text">
+            <strong>People's Development</strong>
+            <span>&amp; Plantation</span>
+          </div>
+        </div>
+        <p>Empowering Sri Lankan farmers with responsible financial services and agricultural development support since 2001.</p>
+        <div class="social-links">
+          <a class="social-link" href="#"><i class="fab fa-facebook-f"></i></a>
+          <a class="social-link" href="#"><i class="fab fa-twitter"></i></a>
+          <a class="social-link" href="#"><i class="fab fa-instagram"></i></a>
+          <a class="social-link" href="#"><i class="fab fa-youtube"></i></a>
+          <a class="social-link" href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="home.html"><i class="fas fa-chevron-right"></i>Home</a></li>
+          <li><a href="about.html"><i class="fas fa-chevron-right"></i>About Us</a></li>
+          <li><a href="service.html"><i class="fas fa-chevron-right"></i>Loan Services</a></li>
+          <li><a href="gallery.html"><i class="fas fa-chevron-right"></i>Gallery</a></li>
+          <li><a href="contact.html"><i class="fas fa-chevron-right"></i>Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Our Services</h4>
+        <ul>
+          <li><a href="service.html"><i class="fas fa-chevron-right"></i>Crop Loans</a></li>
+          <li><a href="service.html"><i class="fas fa-chevron-right"></i>Equipment Finance</a></li>
+          <li><a href="service.html"><i class="fas fa-chevron-right"></i>Plantation Loans</a></li>
+          <li><a href="service.html"><i class="fas fa-chevron-right"></i>Livestock Finance</a></li>
+          <li><a href="service.html"><i class="fas fa-chevron-right"></i>Farm Housing</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Find Us</h4>
+        <div class="footer-map">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d253682.45032672737!2d79.77274637!3d6.92147919!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae253d10f7a7003%3A0x320b2e4d32d3838d!2sColombo%2C%20Sri%20Lanka!5e0!3m2!1sen!2s!4v1716892000000!5m2!1sen!2s" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <div class="footer-contact-item"><i class="fas fa-map-marker-alt"></i>No. 42, Galle Road, Colombo 03</div>
+        <div class="footer-contact-item"><i class="fas fa-phone"></i>+94 11 234 5678</div>
+        <div class="footer-contact-item"><i class="fas fa-envelope"></i>info@pdplantation.lk</div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 People's Development & Plantation. All rights reserved.</span>
+      <div class="footer-legal">
+        <button onclick="openModal('terms')">Terms & Conditions</button>
+        <button onclick="openModal('privacy')">Privacy Policy</button>
+      </div>
+    </div>
+  </div>
+</footer>
+<div class="modal-overlay" id="modal-overlay" onclick="closeModal(event)">
+  <div class="modal-box">
+    <div class="modal-header">
+      <h2 id="modal-title">Terms & Conditions</h2>
+      <button class="modal-close" onclick="closeModal(true)"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="modal-body" id="modal-body"></div>
+  </div>
+</div>
+<div class="success-toast" id="toast"><i class="fas fa-check-circle"></i> <span id="toastMsg">Message sent successfully!</span></div>
+<script src="script.js" defer></script>
+</body>
+</html>
